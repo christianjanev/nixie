@@ -162,7 +162,7 @@
         "min_track_width": 0.127,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.6,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -497,6 +497,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -516,7 +517,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "nixie_1.kicad_pro",
+    "filename": "nixie-breakout.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -554,7 +555,7 @@
       "netlist": "",
       "plot": "/home/christian/Documents/gerber/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "nixie-breakout.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -669,6 +670,12 @@
           "label": "Sim.Library",
           "name": "Sim.Library",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC Part #",
+          "name": "LCSC Part #",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -722,27 +729,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "power.kicad_sch",
-        "name": "power",
-        "uuid": "3c6f1762-0672-46d1-a9c2-3d651cb7624a"
-      },
-      {
-        "filename": "breakout.kicad_sch",
-        "name": "breakout",
-        "uuid": "002ab559-5526-44bb-90c7-ab66e50376b8"
+        "filename": "untitled.kicad_sch",
+        "name": "Breakout",
+        "uuid": "01751978-1f3f-4e3f-958d-624c894792e4"
       }
     ],
-    "used_designators": "#FLG1-6,J1-3,#PWR1-7,V1-3,H1-5,BT1,N1-18,Q1-3,C1-12,U1-13,D1-3,SW1-3,L1-3,#GND1-2,R1-26",
+    "used_designators": "#FLG1-6,#GND1-2,#PWR1-13,BT1,C1-12,D1-3,H1-5,J1-4,L1-3,N1-18,Q1-3,R1-26,SW1-3,U1-13,V1-3",
     "variants": []
   },
   "sheets": [
     [
-      "3c6f1762-0672-46d1-a9c2-3d651cb7624a",
-      "power"
-    ],
-    [
-      "002ab559-5526-44bb-90c7-ab66e50376b8",
-      "breakout"
+      "01751978-1f3f-4e3f-958d-624c894792e4",
+      "Breakout"
     ]
   ],
   "text_variables": {},

@@ -5392,6 +5392,12 @@
 		(uuid "6d1e5d29-5d30-4f59-91cd-14d6ca16c1f2")
 	)
 	(junction
+		(at 128.27 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "79997bd3-482c-4892-a8e7-00edddff31bb")
+	)
+	(junction
 		(at 201.93 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5969,7 +5975,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 58.42) (xy 128.27 52.07)
+			(xy 128.27 58.42) (xy 128.27 55.88)
 		)
 		(stroke
 			(width 0)
@@ -6729,6 +6735,16 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 55.88) (xy 128.27 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7e00cf7-f5b6-408c-839b-4455b5dd6b29")
+	)
+	(wire
+		(pts
 			(xy 24.13 157.48) (xy 36.83 157.48)
 		)
 		(stroke
@@ -6837,6 +6853,16 @@
 		)
 		(uuid "1c750e5b-6794-4a44-abb4-bf250262f1fd")
 	)
+	(label "DATA_IN_1"
+		(at 201.93 128.27 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "284cf57f-19bf-4484-b8cd-7eccd97e5eed")
+	)
 	(label "FB"
 		(at 107.95 68.58 0)
 		(effects
@@ -6857,25 +6883,15 @@
 		)
 		(uuid "38c1792e-754e-4585-ab0a-0b8ce0ff7718")
 	)
-	(label "CLK"
-		(at 163.83 128.27 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4c75d84f-9f1a-43cf-8f33-c27ac3e5c82b")
-	)
 	(label "LE"
-		(at 168.91 128.27 270)
+		(at 204.47 128.27 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "5c920528-4c83-4bb3-9778-4232edc9d777")
+		(uuid "581aba88-9f81-46d0-8b02-c6c099d58cf1")
 	)
 	(label "+12V"
 		(at 49.53 148.59 0)
@@ -6917,16 +6933,6 @@
 		)
 		(uuid "9c64aba0-23f3-47cf-a083-50cd2b11c8cb")
 	)
-	(label "DATA_IN_1"
-		(at 166.37 128.27 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a1531510-1198-4999-8e5f-0f93443131cf")
-	)
 	(label "+170V"
 		(at 118.11 161.29 90)
 		(effects
@@ -6946,6 +6952,16 @@
 			(justify left bottom)
 		)
 		(uuid "afe9748b-1712-4b75-9171-86e793969870")
+	)
+	(label "CLK"
+		(at 199.39 128.27 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bcbd20b3-859a-4777-863a-beee19704540")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -7828,6 +7844,85 @@
 			(project "nixie-power"
 				(path "/3c6f1762-0672-46d1-a9c2-3d651cb7624a"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 120.65 55.88 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1b53029d-80d3-41eb-9bad-45d7fda2c561")
+		(property "Reference" "#PWR021"
+			(at 114.3 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 116.84 55.8799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 120.65 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7cdaf7bf-f1a8-4dae-b23e-0ab4a45610f1")
+		)
+		(instances
+			(project "nixie-power"
+				(path "/3c6f1762-0672-46d1-a9c2-3d651cb7624a"
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -9006,6 +9101,86 @@
 			(project "nixie-power"
 				(path "/3c6f1762-0672-46d1-a9c2-3d651cb7624a"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 124.46 55.88 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "596a1258-09b2-4267-b094-423d24c1da7e")
+		(property "Reference" "C13"
+			(at 124.46 48.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 124.46 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 120.65 56.8452 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 124.46 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e212036a-8af7-4b37-a564-f99ed9acc0ef")
+		)
+		(pin "2"
+			(uuid "8521fa07-a3d3-4c71-9afa-22a8b618933f")
+		)
+		(instances
+			(project "nixie-power"
+				(path "/3c6f1762-0672-46d1-a9c2-3d651cb7624a"
+					(reference "C13")
 					(unit 1)
 				)
 			)
